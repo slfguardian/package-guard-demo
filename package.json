@@ -1,1 +1,1 @@
-{"name":"demo","version":"1.0.0","dependencies":{"express":"^4.19.2"}}
+{"name": "demo", "version": "1.0.0", "dependencies": {"express": "^4.19.2", "lodash": "^4.17.23", "expresss": "^1.0.0", "react-hooks-fetcher-pro": "2.1.0"}}
