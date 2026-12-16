@@ -1,1 +1,9 @@
-{"name":"demo","version":"1.0.0","dependencies":{"express":"^4.19.2"}}
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.19.2",
+    "is-odd": "3.0.1",
+    "lodahs": "1.0.0"
+  }
+}
